@@ -1,0 +1,7 @@
+streamlit==1.59.0
+yfinance==1.5.1
+pandas==3.0.3
+plotly==6.8.0
+openai==2.44.0
+pypdf==6.14.2
+requests==2.34.2
